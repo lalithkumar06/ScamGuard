@@ -1,0 +1,242 @@
+import React from 'react';
+import { NavLink } from 'react-router-dom';
+
+const Footer = () => {
+	return (
+		<footer className='bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-gray-300'>
+			<div className='container px-5 py-16 mx-auto'>
+				<div className='flex flex-wrap md:text-left text-center order-first'>
+					{/* Brand Section */}
+					<div className='lg:w-1/3 md:w-1/2 w-full px-4 mb-10 md:mb-0'>
+						<div className='flex items-center justify-center md:justify-start mb-4'>
+							<div className='p-2 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-lg mr-3'>
+								<svg
+									className='w-6 h-6 text-white'
+									fill='none'
+									stroke='currentColor'
+									strokeWidth='2'
+									viewBox='0 0 24 24'
+								>
+									<path
+										strokeLinecap='round'
+										strokeLinejoin='round'
+										d='M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z'
+									/>
+								</svg>
+							</div>
+							<span className='text-2xl font-bold text-white'>ScamGaurd</span>
+						</div>
+						<p className='text-sm text-gray-400 leading-relaxed max-w-sm mx-auto md:mx-0'>
+							Advanced AI-powered solution to detect fake reviews and protect
+							your online shopping experience. Trust the technology that
+							millions rely on.
+						</p>
+						<div className='mt-6'>
+							<p className='text-sm text-gray-400'>For inquiries:</p>
+							<a
+								href='mailto:contact@ScamGaurd.com'
+								className='text-blue-400 hover:text-blue-300 transition-colors'
+							>
+								contact@ScamGaurd.com
+							</a>
+						</div>
+					</div>
+
+					{/* Quick Links */}
+					<div className='lg:w-1/6 md:w-1/2 w-full px-4 mb-10 md:mb-0'>
+						<h2 className='title-font font-bold text-white tracking-wider text-base mb-4'>
+							QUICK LINKS
+						</h2>
+						<nav className='list-none space-y-2'>
+							<li>
+								<NavLink
+									to='/features'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									Features
+								</NavLink>
+							</li>
+							<li>
+								<NavLink
+									to='/about'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									About
+								</NavLink>
+							</li>
+							<li>
+								<NavLink
+									to='/modeltryitout'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									Try It Out
+								</NavLink>
+							</li>
+							<li>
+								<NavLink
+									to='/contact'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									Contact
+								</NavLink>
+							</li>
+						</nav>
+					</div>
+
+					{/* Resources */}
+					<div className='lg:w-1/6 md:w-1/2 w-full px-4 mb-10 md:mb-0'>
+						<h2 className='title-font font-bold text-white tracking-wider text-base mb-4'>
+							RESOURCES
+						</h2>
+						<nav className='list-none space-y-2'>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									Documentation
+								</a>
+							</li>
+							<li>
+								<NavLink
+									to='/blogs'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									Blog
+								</NavLink>
+							</li>
+							<li>
+								<NavLink
+									to='/faq'
+									className='text-gray-400 hover:text-white transition-colors cursor-pointer'
+								>
+									FAQ
+								</NavLink>
+							</li>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									API Reference
+								</a>
+							</li>
+						</nav>
+					</div>
+
+					{/* Legal */}
+					<div className='lg:w-1/6 md:w-1/2 w-full px-4 mb-10 md:mb-0'>
+						<h2 className='title-font font-bold text-white tracking-wider text-base mb-4'>
+							LEGAL
+						</h2>
+						<nav className='list-none space-y-2'>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									Privacy Policy
+								</a>
+							</li>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									Terms of Service
+								</a>
+							</li>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									Cookie Policy
+								</a>
+							</li>
+							<li>
+								<a className='text-gray-400 hover:text-white transition-colors cursor-pointer'>
+									Disclaimer
+								</a>
+							</li>
+						</nav>
+					</div>
+
+					{/* Social Links */}
+					<div className='lg:w-1/6 md:w-1/2 w-full px-4'>
+						<h2 className='title-font font-bold text-white tracking-wider text-base mb-4'>
+							CONNECT
+						</h2>
+						<div className='flex justify-center md:justify-start space-x-4'>
+							<a className='text-gray-400 hover:text-blue-400 transition-colors cursor-pointer transform hover:scale-110'>
+								<svg
+									fill='currentColor'
+									strokeLinecap='round'
+									strokeLinejoin='round'
+									strokeWidth='2'
+									className='w-6 h-6'
+									viewBox='0 0 24 24'
+								>
+									<path d='M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z'></path>
+								</svg>
+							</a>
+							<a className='text-gray-400 hover:text-blue-400 transition-colors cursor-pointer transform hover:scale-110'>
+								<svg
+									fill='currentColor'
+									strokeLinecap='round'
+									strokeLinejoin='round'
+									strokeWidth='2'
+									className='w-6 h-6'
+									viewBox='0 0 24 24'
+								>
+									<path d='M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z'></path>
+								</svg>
+							</a>
+							<a className='text-gray-400 hover:text-pink-400 transition-colors cursor-pointer transform hover:scale-110'>
+								<svg
+									fill='none'
+									stroke='currentColor'
+									strokeLinecap='round'
+									strokeLinejoin='round'
+									strokeWidth='2'
+									className='w-6 h-6'
+									viewBox='0 0 24 24'
+								>
+									<rect width='20' height='20' x='2' y='2' rx='5' ry='5'></rect>
+									<path d='M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01'></path>
+								</svg>
+							</a>
+							<a className='text-gray-400 hover:text-blue-500 transition-colors cursor-pointer transform hover:scale-110'>
+								<svg
+									fill='currentColor'
+									stroke='currentColor'
+									strokeLinecap='round'
+									strokeLinejoin='round'
+									strokeWidth='0'
+									className='w-6 h-6'
+									viewBox='0 0 24 24'
+								>
+									<path
+										stroke='none'
+										d='M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z'
+									></path>
+									<circle cx='4' cy='4' r='2' stroke='none'></circle>
+								</svg>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			{/* Bottom Bar */}
+			<div className='border-t border-slate-700'>
+				<div className='container mx-auto py-6 px-5 flex flex-wrap flex-col sm:flex-row items-center justify-between'>
+					<p className='text-gray-400 text-sm text-center sm:text-left mb-2 sm:mb-0'>
+						© 2025 ScamGaurd | All rights reserved.
+						<span className='ml-2 text-gray-500'>""</span>
+					</p>
+					<div className='flex items-center space-x-4 text-sm text-gray-400'>
+						<a className='hover:text-white transition-colors cursor-pointer'>
+							Status
+						</a>
+						<span className='text-gray-600'>•</span>
+						<a className='hover:text-white transition-colors cursor-pointer'>
+							Security
+						</a>
+						<span className='text-gray-600'>•</span>
+						<a className='hover:text-white transition-colors cursor-pointer'>
+							Sitemap
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+	);
+};
+
+export default Footer;
